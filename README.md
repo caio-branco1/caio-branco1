@@ -1,40 +1,17 @@
-# 👋 Olá! Eu sou o Caio Branco.
+# 👋 Olá! Eu sou o Caio Branco
 
-🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS)
-
-🧪 Em transição de carreira para Quality Assurance (QA)
-
+🎓 Estudante de Análise e Desenvolvimento de Sistemas
+💼 Estagiário de Analytics na Vivo
 📍 São Paulo - SP
 
----
+## Sobre mim
+Sou formado em Educação Física e fui treinador de futebol competitivo.
+Hoje estou em transição para tecnologia, construindo a base com projetos práticos.
 
-## 🚀 Sobre mim
-
-Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) e estou em transição de carreira para a área de Tecnologia, com foco em Qualidade de Software (QA).
-
-Neste GitHub compartilho minha evolução por meio de projetos, estudos e desafios práticos desenvolvidos durante a minha jornada.
-
----
-
-## 📚 Atualmente estudando
-
-- Fundamentos de QA
-- Testes de Software
-- Git e GitHub
-- Inglês para Tecnologia
-- Testes de API
+## Estudando agora
 - SQL
+- Git e GitHub
+- Python
 
----
-
-## 🎯 Objetivos
-
-- Construir um portfólio sólido em QA
-- Aprender testes manuais e automatizados
-- Conquistar minha primeira oportunidade na área de Tecnologia
-- Evoluir continuamente como profissional
-- Contribuir para projetos reais de tecnologia.
-
----
-
-> "Todo especialista um dia foi iniciante."
+## Projetos
+- Em breve: análise de treinos de futebol com SQL (dados fictícios)
