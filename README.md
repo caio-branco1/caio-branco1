@@ -13,5 +13,8 @@ Hoje estou em transição para tecnologia, construindo a base com projetos prát
 - Git e GitHub
 - Python
 
+## Interesses
+- Dados, desenvolvimento e qualidade de software (QA)
+
 ## Projetos
 - Em breve: análise de treinos de futebol com SQL (dados fictícios)
