@@ -33,4 +33,4 @@ Construir uma base sólida em dados e código para evoluir até a criação de *
 ---
 
 ### 📫 Contato
-- [LinkedIn](www.linkedin.com/in/caio-branco-1a1305402)
+- [LinkedIn](https://www.linkedin.com/in/caio-branco-1a1305402)
